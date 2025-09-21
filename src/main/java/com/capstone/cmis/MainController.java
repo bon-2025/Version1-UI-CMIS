@@ -1,20 +1,35 @@
 package com.capstone.cmis;
 
 import javafx.fxml.FXML;
+import javafx.scene.Scene;
+import javafx.scene.control.Label;
+import javafx.scene.input.MouseEvent;
 import javafx.scene.layout.AnchorPane;
 import javafx.scene.layout.VBox;
+import javafx.stage.Stage;
 
 public class MainController {
     @FXML
     private VBox container;
-
     @FXML
     public AnchorPane main;
+    @FXML
+    public Label label;
+    @FXML
+    public VBox Dashboard;
 
+    public void test(MouseEvent event){
+
+    }
+    public void test2(MouseEvent event){
+
+    }
     @FXML
     public void initialize(){
-        container.prefWidthProperty().bind(main.widthProperty().multiply(0.2));
-        container.prefHeightProperty().bind(main.heightProperty());
+//        container.prefWidthProperty().bind(main.widthProperty().multiply(0.2));
+//        container.prefHeightProperty().bind(main.heightProperty());
+
+        Dashboard.setOnMouseClicked(this::test);
     }
 
 

@@ -2,6 +2,7 @@
     -fx-background-color: rgba(12, 140, 233, 1);
     -fx-font-weight: bold;
     -fx-font-size: 20px;
+    -fx-pref-height: 100;
 }
 .logo-container{
     -fx-alignment: center;

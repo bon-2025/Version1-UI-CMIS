@@ -1,15 +1,25 @@
 
 .main {
-    -fx-pref-height: 500px;
-    -fx-pref-width: 700;
+    -fx-pref-height: 1000px;
+    -fx-pref-width: 1000;
+    -fx-background-color: rgba(245, 245, 245, 1);
 }
-
-.button{
-    fx-fill:white;
-    -fx-bottom: #4CAF50;
-    -fx-font-size: 16px;
+.nav-container{
+    -fx-pref-height: 1000px;
+    -fx-pref-width: 300;
+    -fx-background-color: rgb(255, 255, 255);
 }
-
 ._container {
-    -fx-background-color: black;
+    -fx-background-color: rgb(255, 255, 255);
+}
+
+.notification-container {
+    -fx-background-color: rgb(255, 255, 255);
+    -fx-pref-height:70;
+    -fx-pref-width:1210;
+}
+.status-container {
+    -fx-background-color: rgb(255, 255, 255);
+    -fx-pref-height:380;
+    -fx-pref-width:580;
 }

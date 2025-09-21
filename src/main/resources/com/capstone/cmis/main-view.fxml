@@ -1,11 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<?import javafx.scene.control.Button?>
-<?import javafx.scene.control.TitledPane?>
-<?import javafx.scene.control.Label?>
-<AnchorPane fx:id="main" styleClass="main" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.capstone.cmis.MainController" stylesheets="@main-view.css" >
-    <fx:include source="Shared/Sidebar.fxml" fx:id="container"/>
+<AnchorPane fx:id="main" prefHeight="500.0" prefWidth="944.0" styleClass="main" stylesheets="@main-view.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.capstone.cmis.MainController">
+    <VBox fx:id="container" prefWidth="284.0" styleClass="nav-container" stylesheets="@main-view.css">
+        <fx:include fx:id="logo" source="Shared/Components/Logo/logo-components.fxml" />
+      <Accordion />
+        <fx:include fx:id="Dashboard" source="Shared/Components/Nav/nav-components-home-blue.fxml" />
+        <fx:include source="Shared/Components/Nav/nav-components-people-black.fxml" />
+        <fx:include source="Shared/Components/Nav/nav-components-person-black.fxml" />
+        <fx:include source="Shared/Components/Nav/nav-components-settings-black.fxml" />
+    </VBox>
+   <HBox alignment="CENTER_RIGHT" layoutX="320.0" layoutY="10" styleClass="notification-container" stylesheets="@main-view.css">
+
+   </HBox>
+
+    <HBox alignment="CENTER_RIGHT" layoutX="320.0" layoutY="90" styleClass="status-container" stylesheets="@main-view.css">
+
+    </HBox>
+    <HBox alignment="CENTER_RIGHT" layoutX="920.0" layoutY="90" styleClass="status-container" stylesheets="@main-view.css">
+
+    </HBox>
+
+    <HBox alignment="CENTER_RIGHT" layoutX="320.0" layoutY="490" styleClass="status-container" stylesheets="@main-view.css">
+
+    </HBox>
+    <HBox alignment="CENTER_RIGHT" layoutX="920.0" layoutY="490" styleClass="status-container" stylesheets="@main-view.css">
+
+    </HBox>
+
 </AnchorPane>

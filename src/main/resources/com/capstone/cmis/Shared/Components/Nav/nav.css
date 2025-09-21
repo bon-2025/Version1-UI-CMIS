@@ -1,0 +1,101 @@
+.container{
+    -fx-background-color: rgb(255, 255, 255);
+    -fx-pref-height: 75px;
+}
+.icon-container{
+    -fx-pref-height: 70px;
+    -fx-background-color: rgb(255, 255, 255);
+    -fx-padding: 10px;
+}
+.icon-home-blue{
+    -fx-background-color: rgba(255, 255, 255, 1);
+    -fx-background-image: url("home-blue.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-pref-width: 50px;
+    -fx-pref-height: 50px;
+    -fx-background-size: 50px 50px;
+}
+.icon-home-black{
+    -fx-background-color: rgba(255, 255, 255, 1);
+    -fx-background-image: url("home-black.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-pref-width: 50px;
+    -fx-pref-height: 50px;
+    -fx-background-size: 50px 50px;
+}
+
+.icon-name-blue{
+    -fx-text-fill: rgba(12, 140, 233, 1);
+    -fx-pref-width: 140px;
+    -fx-pref-height: 50px;
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+    -fx-alignment: center-right;
+}
+.icon-name-black{
+    -fx-text-fill: rgba(0, 0, 0, 1);
+    -fx-pref-width: 140px;
+    -fx-pref-height: 50px;
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+    -fx-alignment: center-right;
+}
+
+.icon-people-black {
+    -fx-background-color: rgba(255, 255, 255, 1);
+    -fx-background-image: url("people-black.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-pref-width: 50px;
+    -fx-pref-height: 50px;
+    -fx-background-size: 50px 50px;
+}
+.icon-people-blue {
+    -fx-background-color: rgba(255, 255, 255, 1);
+    -fx-background-image: url("people-blue.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-pref-width: 50px;
+    -fx-pref-height: 50px;
+    -fx-background-size: 50px 50px;
+}
+
+.icon-add-black {
+    -fx-background-color: rgba(255, 255, 255, 1);
+    -fx-background-image: url("person-black.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-pref-width: 50px;
+    -fx-pref-height: 50px;
+    -fx-background-size: 50px 50px;
+}
+.icon-add-blue {
+    -fx-background-color: rgba(255, 255, 255, 1);
+    -fx-background-image: url("person-blue.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-pref-width: 50px;
+    -fx-pref-height: 50px;
+    -fx-background-size: 50px 50px;
+}
+
+.icon-settings-black {
+    -fx-background-color: rgba(255, 255, 255, 1);
+    -fx-background-image: url("settings-black.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-pref-width: 50px;
+    -fx-pref-height: 50px;
+    -fx-background-size: 50px 50px;
+}
+.icon-settings-blue {
+    -fx-background-color: rgba(255, 255, 255, 1);
+    -fx-background-image: url("settings-black.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-pref-width: 50px;
+    -fx-pref-height: 50px;
+    -fx-background-size: 50px 50px;
+}

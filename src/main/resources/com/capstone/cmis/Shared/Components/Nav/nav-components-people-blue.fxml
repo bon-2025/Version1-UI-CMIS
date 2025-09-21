@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox   stylesheets="@nav.css"
+        styleClass="container"
+        xmlns="http://javafx.com/javafx"
+        xmlns:fx="http://javafx.com/fxml"
+        prefHeight="400.0" prefWidth="600.0">
+    <HBox styleClass="icon-container" stylesheets="@nav.css">
+        <Label styleClass="icon-people-blue" stylesheets="@nav.css"/>
+        <Label styleClass="icon-name-blue" stylesheets="@nav.css" text="Dashboard"/>
+    </HBox>
+
+
+</VBox>

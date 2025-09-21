@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?import javafx.scene.layout.*?>
-
-<VBox fx:id="sidebar" xmlns="http://javafx.com/javafx" xmlns:fx="http://java.sun.com/JSP/Page" stylesheets="@Sidebar.css" styleClass="_container" fx:controller="com.capstone.cmis.Shared.SidebarController">
-    <fx:include source="Components/Logo/logo-components.fxml" fx:id="logo"/>
-</VBox>
-
