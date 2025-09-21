@@ -1,0 +1,15 @@
+
+.main {
+    -fx-pref-height: 500px;
+    -fx-pref-width: 700;
+}
+
+.button{
+    fx-fill:white;
+    -fx-bottom: #4CAF50;
+    -fx-font-size: 16px;
+}
+
+._container {
+    -fx-background-color: black;
+}

@@ -1,0 +1,29 @@
+.container{
+    -fx-background-color: rgba(12, 140, 233, 1);
+    -fx-font-weight: bold;
+    -fx-font-size: 20px;
+}
+.logo-container{
+    -fx-alignment: center;
+    -fx-pref-width: 100;
+}
+.title-container{
+    -fx-alignment: center;
+    -fx-pref-width: 100;
+}
+.logo{
+    -fx-background-color: rgba(12, 140, 233, 1);
+    -fx-background-image: url("folder.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center;
+    -fx-pref-width: 64px;
+    -fx-pref-height: 64px;
+    -fx-background-size: 64px 64px;
+}
+
+.title {
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-text-fill: rgba(0, 0, 0, 1);
+    -fx-alignment: center;
+}

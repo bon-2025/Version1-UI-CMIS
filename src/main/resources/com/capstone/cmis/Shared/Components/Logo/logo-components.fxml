@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox stylesheets="@Logo.css" styleClass="container" xmlns="http://javafx.com/javafx" fx:id="container" xmlns:fx="http://javafx.com/fxml">
+    <HBox styleClass="logo-container" stylesheets="@Logo.css">
+        <Button stylesheets="@Logo.css" styleClass="logo"/>
+    </HBox>
+    <HBox styleClass="title-container" stylesheets="@Logo.css">
+        <Label text="CMIS" stylesheets="@Logo.css" styleClass="title"/>
+    </HBox>
+
+</HBox>

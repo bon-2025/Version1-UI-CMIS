@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.BarChart?>
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="CONTROLLER_NAME"
+            prefHeight="400.0" prefWidth="600.0">
+    <BarChart fx:id="barChart" prefWidth="600" prefHeight="400" maxHeight="500" maxWidth="600">
+        <xAxis>
+            <CategoryAxis fx:id="xAxis" label="Months" />
+        </xAxis>
+        <yAxis>
+            <NumberAxis fx:id="yAxis" label="Number of Decedents"/>
+        </yAxis>
+    </BarChart>
+
+</AnchorPane>
